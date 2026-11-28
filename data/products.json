@@ -63,6 +63,14 @@
     {
       "id": "anatolian-turkish-rug-motifs",
       "name": "Anatolian Turkish Rug Motifs"
+    },
+    {
+      "id": "anatolian-turkish-rug-motifs-ii",
+      "name": "Anatolian Turkish Rug Motifs II"
+    },
+    {
+      "id": "anatolian-kilim-carpet-mix",
+      "name": "Anatolian Kilim & Carpet Mix"
     }
   ],
   "products": [
@@ -9423,6 +9431,2246 @@
       "asset_status": "licensed_or_original_art_required",
       "art_direction": "Belgelendirilmiş Anadolu/Türk halı-kilim motif ailesine dayalı tek motif koleksiyon kartı. Motif: Madalyon. Referans açıklaması: Anadolu halılarında merkezî madalyon kompozisyonu. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, bordo, altın. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
       "collection_id": "anatolian-turkish-rug-motifs",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_341",
+      "name": "Tarak",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Tarak. Referans açıklaması: Tarak biçimli, dişli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_341",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Tarak. Referans açıklaması: Tarak biçimli, dişli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_342",
+      "name": "Gül",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Gül. Referans açıklaması: Rozet/gül biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, krem, yeşil. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_342",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Gül. Referans açıklaması: Rozet/gül biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, krem, yeşil. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_343",
+      "name": "Lale",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Lale. Referans açıklaması: Lale biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, fildişi, çam yeşili. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_343",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Lale. Referans açıklaması: Lale biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, fildişi, çam yeşili. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_344",
+      "name": "Karanfil",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Karanfil. Referans açıklaması: Tırtıklı çiçek biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, krem, koyu yeşil. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_344",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Karanfil. Referans açıklaması: Tırtıklı çiçek biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, krem, koyu yeşil. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_345",
+      "name": "Nar",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Nar. Referans açıklaması: Nar meyvesi biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kırmızı, hardal, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_345",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Nar. Referans açıklaması: Nar meyvesi biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kırmızı, hardal, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_346",
+      "name": "Sümbül",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Sümbül. Referans açıklaması: Salkım çiçek biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_346",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Sümbül. Referans açıklaması: Salkım çiçek biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_347",
+      "name": "Haç",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Haç. Referans açıklaması: Eşit kollu haç biçimli geometrik motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_347",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Haç. Referans açıklaması: Eşit kollu haç biçimli geometrik motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_348",
+      "name": "Kandil",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kandil. Referans açıklaması: Kandil biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_348",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kandil. Referans açıklaması: Kandil biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_349",
+      "name": "İbrik",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: İbrik. Referans açıklaması: İbrik/sürahi biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_349",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: İbrik. Referans açıklaması: İbrik/sürahi biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_350",
+      "name": "Tavuk Ayağı",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Tavuk Ayağı. Referans açıklaması: Üç parmaklı ayak izi biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_350",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Tavuk Ayağı. Referans açıklaması: Üç parmaklı ayak izi biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_351",
+      "name": "Kartal",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kartal. Referans açıklaması: Kanatları açık kuş biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, hardal, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_351",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kartal. Referans açıklaması: Kanatları açık kuş biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, hardal, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_352",
+      "name": "Güvercin",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Güvercin. Referans açıklaması: Yan görünüşlü kuş biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: mavi, beyaz, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_352",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Güvercin. Referans açıklaması: Yan görünüşlü kuş biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: mavi, beyaz, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_353",
+      "name": "Koç",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Koç. Referans açıklaması: Boynuzlu koç başı biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, krem, siyah. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_353",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Koç. Referans açıklaması: Boynuzlu koç başı biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, krem, siyah. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_354",
+      "name": "Geyik",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Geyik. Referans açıklaması: Dallı boynuzlu geyik biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kiremit, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_354",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Geyik. Referans açıklaması: Dallı boynuzlu geyik biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kiremit, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_355",
+      "name": "Deve",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Deve. Referans açıklaması: Yan görünüşlü deve biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_355",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Deve. Referans açıklaması: Yan görünüşlü deve biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_356",
+      "name": "Kaplumbağa",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kaplumbağa. Referans açıklaması: Üstten görünüşlü kaplumbağa biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, hardal, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_356",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kaplumbağa. Referans açıklaması: Üstten görünüşlü kaplumbağa biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, hardal, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_357",
+      "name": "Yaprak",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Yaprak. Referans açıklaması: Yaprak biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_357",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Yaprak. Referans açıklaması: Yaprak biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_358",
+      "name": "Kıvrık Dal",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kıvrık Dal. Referans açıklaması: Kıvrımlı dal biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: yeşil, krem, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_358",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kıvrık Dal. Referans açıklaması: Kıvrımlı dal biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: yeşil, krem, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_359",
+      "name": "Haşhaş",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Haşhaş. Referans açıklaması: Haşhaş başı biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_359",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Haşhaş. Referans açıklaması: Haşhaş başı biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_360",
+      "name": "Sarmaşık",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Sarmaşık. Referans açıklaması: Sarmaşık/asma biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kırmızı, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_360",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Sarmaşık. Referans açıklaması: Sarmaşık/asma biçimli bitkisel motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kırmızı, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_361",
+      "name": "Güneş",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Güneş. Referans açıklaması: Işınlı güneş biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: hardal, kırmızı, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_361",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Güneş. Referans açıklaması: Işınlı güneş biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: hardal, kırmızı, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_362",
+      "name": "Ay",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Ay. Referans açıklaması: Hilal biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, altın. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_362",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Ay. Referans açıklaması: Hilal biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, altın. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_363",
+      "name": "Hasır",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Hasır. Referans açıklaması: Örgü/hasır dokusu biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, siyah. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_363",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Hasır. Referans açıklaması: Örgü/hasır dokusu biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, siyah. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_364",
+      "name": "Zikzak",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Zikzak. Referans açıklaması: Kırık çizgi (zikzak) bordür motifi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_364",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Zikzak. Referans açıklaması: Kırık çizgi (zikzak) bordür motifi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_365",
+      "name": "Merdiven",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Merdiven. Referans açıklaması: Basamaklı merdiven biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kahve, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_365",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Merdiven. Referans açıklaması: Basamaklı merdiven biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kahve, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_366",
+      "name": "Kafes",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kafes. Referans açıklaması: Kafes/çapraz ağ biçimli geometrik motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_366",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kafes. Referans açıklaması: Kafes/çapraz ağ biçimli geometrik motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_367",
+      "name": "Beşik",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Beşik. Referans açıklaması: Beşik biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: pembe-kiremit, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_367",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Beşik. Referans açıklaması: Beşik biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: pembe-kiremit, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_368",
+      "name": "Kemer",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kemer. Referans açıklaması: Kemer/niş biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_368",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Kemer. Referans açıklaması: Kemer/niş biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_369",
+      "name": "Mızrak",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Mızrak. Referans açıklaması: Mızrak ucu biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kemik, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_369",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Mızrak. Referans açıklaması: Mızrak ucu biçimli motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kemik, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_370",
+      "name": "Dağ",
+      "desc": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Dağ. Referans açıklaması: Sıradağ/zirve biçimli geometrik motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Turkish Rug Motifs II",
+      "cat": "anatolian-turkish-rug-motifs-ii",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_370",
+      "isNew": true,
+      "collection": "Anatolian Turkish Rug Motifs II",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim motif ailesinden esinlenen tek motif koleksiyon kartı. Motif: Dağ. Referans açıklaması: Sıradağ/zirve biçimli geometrik motif. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-turkish-rug-motifs-ii",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_371",
+      "name": "Şeritli Kilim — Muska & Yılan",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Muska, Yılan, Kartal. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_371",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Muska, Yılan, Kartal. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_372",
+      "name": "Şeritli Kilim — Aşk ve Birleşim & Haç",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Aşk ve Birleşim, Haç, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kırmızı, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_372",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Aşk ve Birleşim, Haç, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kırmızı, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_373",
+      "name": "Şeritli Kilim — Muska & Deve",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Muska, Deve, Pıtrak. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_373",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Muska, Deve, Pıtrak. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_374",
+      "name": "Şeritli Kilim — Muska & Bereket",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Muska, Bereket, Kurt İzi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_374",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Muska, Bereket, Kurt İzi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_375",
+      "name": "Şeritli Kilim — Kartal & Deve",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Kartal, Deve, Haç. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_375",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Kartal, Deve, Haç. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_376",
+      "name": "Şeritli Kilim — Testere Dişi & Mızrak",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Testere Dişi, Mızrak, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, hardal. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_376",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Testere Dişi, Mızrak, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, hardal. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_377",
+      "name": "Şeritli Kilim — Dağ & Kurt İzi",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Dağ, Kurt İzi, Testere Dişi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_377",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Dağ, Kurt İzi, Testere Dişi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_378",
+      "name": "Şeritli Kilim — Bereket & Kafes",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Bereket, Kafes, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, fildişi, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_378",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Bereket, Kafes, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, fildişi, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_379",
+      "name": "Şeritli Kilim — Parmaklı & Baklava",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Parmaklı, Baklava, Saç Bağı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, altın, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_379",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Parmaklı, Baklava, Saç Bağı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, altın, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_380",
+      "name": "Şeritli Kilim — Bukağı & Baklava",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Bukağı, Baklava, Saç Bağı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kiremit, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_380",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Bukağı, Baklava, Saç Bağı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kiremit, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_381",
+      "name": "Şeritli Kilim — Yıldız & Kurt İzi",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Yıldız, Kurt İzi, Kurt Ağzı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: mavi, beyaz, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_381",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Yıldız, Kurt İzi, Kurt Ağzı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: mavi, beyaz, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_382",
+      "name": "Şeritli Kilim — Yılan & Haç",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Yılan, Haç, Göz. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: hardal, kırmızı, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_382",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Yılan, Haç, Göz. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: hardal, kırmızı, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_383",
+      "name": "Sütunlu Kilim — Pıtrak & Testere Dişi",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Pıtrak, Testere Dişi, Kartal. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, krem, çam yeşili. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_383",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Pıtrak, Testere Dişi, Kartal. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, krem, çam yeşili. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_384",
+      "name": "Sütunlu Kilim — Mızrak & Bukağı",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Mızrak, Bukağı, Kurt İzi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_384",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Mızrak, Bukağı, Kurt İzi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_385",
+      "name": "Sütunlu Kilim — Parmaklı & Kurt İzi",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Parmaklı, Kurt İzi, Akrep. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, altın, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_385",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Parmaklı, Kurt İzi, Akrep. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, altın, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_386",
+      "name": "Sütunlu Kilim — Zikzak & Bereket",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Zikzak, Bereket, Kartal. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: pembe-kiremit, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_386",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Zikzak, Bereket, Kartal. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: pembe-kiremit, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_387",
+      "name": "Sütunlu Kilim — Zikzak & Baklava",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Zikzak, Baklava, Haç. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kahve, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_387",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Zikzak, Baklava, Haç. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kahve, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_388",
+      "name": "Sütunlu Kilim — Çengel & Tarak",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Çengel, Tarak, Haç. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: yeşil, krem, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_388",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Çengel, Tarak, Haç. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: yeşil, krem, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_389",
+      "name": "Halkalı Baklava Kilim — Madalyon",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Madalyon, Kurt İzi, Muska. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırık beyaz, koyu kırmızı, indigo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_389",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Madalyon, Kurt İzi, Muska. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırık beyaz, koyu kırmızı, indigo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_390",
+      "name": "Halkalı Baklava Kilim — Yıldız",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Yıldız, Baklava, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: sarı, lacivert, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_390",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Yıldız, Baklava, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: sarı, lacivert, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_391",
+      "name": "Halkalı Baklava Kilim — Göz",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Göz, Aşk ve Birleşim, Muska. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_391",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Göz, Aşk ve Birleşim, Muska. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_392",
+      "name": "Halkalı Baklava Kilim — Göz (Koyu Kırmızı)",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Göz, Aşk ve Birleşim, Yılan. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kırmızı, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_392",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Göz, Aşk ve Birleşim, Yılan. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kırmızı, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_393",
+      "name": "Halkalı Baklava Kilim — Madalyon (Bordo)",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Madalyon, Koçboynuzu, Su Yolu. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_393",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Madalyon, Koçboynuzu, Su Yolu. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_394",
+      "name": "Halkalı Baklava Kilim — Baklava",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Baklava, Kurt Ağzı, Testere Dişi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_394",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Baklava, Kurt Ağzı, Testere Dişi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_395",
+      "name": "Madalyonlu Halı — Madalyon",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Madalyon, Sümbül, Göz. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_395",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Madalyon, Sümbül, Göz. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_396",
+      "name": "Madalyonlu Halı — Mihrab",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Mihrab, Lale, Baklava. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, hardal. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_396",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Mihrab, Lale, Baklava. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, hardal. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_397",
+      "name": "Madalyonlu Halı — Gül",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Gül, Gelin Kız, Yıldız. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_397",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Gül, Gelin Kız, Yıldız. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_398",
+      "name": "Madalyonlu Halı — Kandil",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Kandil, Gelin Kız, Kurt İzi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, fildişi, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_398",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Kandil, Gelin Kız, Kurt İzi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, fildişi, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_399",
+      "name": "Madalyonlu Halı — Güneş",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Güneş, Gül, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, altın, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_399",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Güneş, Gül, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, altın, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_400",
+      "name": "Madalyonlu Halı — Kemer",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Kemer, Nar, Akrep. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kiremit, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_400",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Kemer, Nar, Akrep. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kiremit, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_401",
+      "name": "Madalyonlu Halı — Hayat Ağacı",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Hayat Ağacı, Gelin Kız, Bereket. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: mavi, beyaz, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_401",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Hayat Ağacı, Gelin Kız, Bereket. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: mavi, beyaz, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_402",
+      "name": "Madalyonlu Halı — Çiçek / Penç",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Çiçek / Penç, Eli Böğründe, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: hardal, kırmızı, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_402",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Çiçek / Penç, Eli Böğründe, Çengel. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: hardal, kırmızı, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_403",
+      "name": "Madalyonlu Halı — Kemer (Bordo)",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Kemer, Kral Kızı, Aşk ve Birleşim. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, krem, çam yeşili. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_403",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Kemer, Kral Kızı, Aşk ve Birleşim. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, krem, çam yeşili. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_404",
+      "name": "Madalyonlu Halı — Güneş (Siyah)",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Güneş, Küpe, Muska. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_404",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Güneş, Küpe, Muska. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_405",
+      "name": "Hayvan Motifli Şeritli Kilim — Kartal, Geyik & Deve",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Kartal, Geyik, Deve. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_405",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Kartal, Geyik, Deve. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_406",
+      "name": "Hayvan Motifli Sütunlu Kilim — Koç, Deve & Tavuk Ayağı",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Koç, Deve, Tavuk Ayağı. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_406",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: dikey sütun kompozisyonu; motifler: Koç, Deve, Tavuk Ayağı. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_407",
+      "name": "Hayvan Motifli Dolu Zeminli Halı — Güvercin & Kuş",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Güvercin, Kuş, Kurt İzi. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: mavi, beyaz, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_407",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Güvercin, Kuş, Kurt İzi. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: mavi, beyaz, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_408",
+      "name": "Hayvan Motifli Madalyonlu Halı — Kartal",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Kartal, Koç, Geyik. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_408",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: merkez madalyon ve köşe süslemeli halı kompozisyonu; motifler: Kartal, Koç, Geyik. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_409",
+      "name": "Hayvan Motifli Halkalı Kilim — Kaplumbağa",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Kaplumbağa, Akrep, Yılan. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_409",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: iç içe baklava (halka) kompozisyonu; motifler: Kaplumbağa, Akrep, Yılan. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_410",
+      "name": "Hayvan Motifli Şeritli Kilim — Kurt Ağzı, Akrep & Yılan",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Kurt Ağzı, Akrep, Yılan. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_410",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: kilim (düz dokuma). Kompozisyon: yatay şerit kompozisyonu; motifler: Kurt Ağzı, Akrep, Yılan. Hayvan figürlü Anadolu dokuma motifleri öne çıkar. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_411",
+      "name": "Dolu Zeminli Halı — Kral Kızı & Sandık",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Kral Kızı, Sandık, Kurt İzi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_411",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Kral Kızı, Sandık, Kurt İzi. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: lacivert, krem, kırmızı. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_412",
+      "name": "Dolu Zeminli Halı — Kuş & Elibelinde",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Kuş, Elibelinde, Tavuk Ayağı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kırmızı, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_412",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Kuş, Elibelinde, Tavuk Ayağı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu kırmızı, krem, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_413",
+      "name": "Dolu Zeminli Halı — Sarmaşık & Kaplumbağa",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Sarmaşık, Kaplumbağa, Güneş. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_413",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Sarmaşık, Kaplumbağa, Güneş. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: bordo, hardal, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_414",
+      "name": "Dolu Zeminli Halı — Sandık & Nar",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Sandık, Nar, Yıldız. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_414",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Sandık, Nar, Yıldız. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: siyah, kırmızı, kemik. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_415",
+      "name": "Dolu Zeminli Halı — Küpe & Sarmaşık",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Küpe, Sarmaşık, Baklava. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_415",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Küpe, Sarmaşık, Baklava. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: çam yeşili, krem, kiremit. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_416",
+      "name": "Dolu Zeminli Halı — Sandık & Nar (Indigo)",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Sandık, Nar, Merdiven. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, hardal. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_416",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Sandık, Nar, Merdiven. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: indigo, krem, hardal. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_417",
+      "name": "Dolu Zeminli Halı — Hayat Ağacı & Gelin Kız",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Hayat Ağacı, Gelin Kız, Muska. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_417",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Hayat Ağacı, Gelin Kız, Muska. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kiremit, krem, koyu kahve. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_418",
+      "name": "Dolu Zeminli Halı — Kaplumbağa & Küpe",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Kaplumbağa, Küpe, Su Yolu. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, fildişi, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_418",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Kaplumbağa, Küpe, Su Yolu. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: kırmızı, fildişi, lacivert. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_419",
+      "name": "Dolu Zeminli Halı — Hayat Ağacı & Yaprak",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Hayat Ağacı, Yaprak, Parmaklı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, altın, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_419",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "portrait",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Hayat Ağacı, Yaprak, Parmaklı. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu mavi, altın, bordo. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
+      "collection_type": "turkish_rug_motif"
+    },
+    {
+      "id": "nx280_420",
+      "name": "Dolu Zeminli Halı — Karanfil & Yaprak",
+      "desc": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Karanfil, Yaprak, Yıldız. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kiremit, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "tagline": "Anatolian Kilim & Carpet Mix",
+      "cat": "anatolian-kilim-carpet-mix",
+      "type": "permanent",
+      "acq": [
+        "Purchase"
+      ],
+      "price": 5500.0,
+      "inventory": {
+        "policy": "limited",
+        "total": 2
+      },
+      "status": "published",
+      "version": 1,
+      "usage": "Kalıcı koleksiyon kart yüzeyi; banka kart editöründe mevcut kartına uygulanır.",
+      "skin": "nx280_420",
+      "isNew": true,
+      "collection": "Anatolian Kilim & Carpet Mix",
+      "orientation": "landscape",
+      "rarity": "rare",
+      "asset_status": "licensed_or_original_art_required",
+      "art_direction": "Anadolu/Türk halı-kilim dokuma geleneğinden esinlenen kompozisyon kartı: halı (havlı dokuma). Kompozisyon: dolu zeminli tekrar kompozisyonu; motifler: Karanfil, Yaprak, Yıldız. Geleneksel dokuma geometrisini, yün iplik dokusunu ve doğal boya hissini koru; renk paleti: koyu yeşil, kiremit, krem. Çağdaş premium sunum olabilir ama motifin temel geometrisini uydurma/bozma. Yöre veya anlam kesin değilse kart açıklamasında kesin anlam iddiası kurma; motif adı ve görsel biçimiyle yetin.",
+      "collection_id": "anatolian-kilim-carpet-mix",
       "collection_type": "turkish_rug_motif"
     }
   ],

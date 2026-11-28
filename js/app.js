@@ -10,11 +10,14 @@
     "precision-engineering":"Mechanical Poetry", "finance-heritage":"The Ledger Society", "modern-surface-lab":"Surface Futures",
     "football-supporters-turkiye":"Stadium Nights · TR", "football-supporters-international":"World Terraces",
     "basketball-supporters-turkiye":"Courtside · TR", "basketball-supporters-international":"Global Courts",
-    "anatolian-turkish-rug-motifs":"Anatolian Geometries"
+    "anatolian-turkish-rug-motifs":"Anatolian Geometries", "anatolian-turkish-rug-motifs-ii":"Anatolian Geometries II",
+    "anatolian-kilim-carpet-mix":"Kilim & Halı Karması"
   };
   const is280 = (p) => /^nx(?:250|280)_\d{3}$/.test(String(p?.id || ""));
-  const productTitle = (p) => is280(p) ? `Nexus Collectible ${p.id.slice(-3)}` : p.name;
-  const productDescription = (p) => is280(p) ? "FOREVYE NEXUS için hazırlanmış özgün geometrik sanat, katmanlı materyal dokusu ve sınırlı seri kart yüzeyi." : p.desc;
+  const isRug = (p) => p?.collection_type === "turkish_rug_motif";
+  const fold = (s) => String(s || "").toLocaleLowerCase("tr").replace(/ı/g, "i").replace(/ş/g, "s").replace(/ğ/g, "g").replace(/ü/g, "u").replace(/ö/g, "o").replace(/ç/g, "c").replace(/İ/g, "i");
+  const productTitle = (p) => isRug(p) ? p.name : is280(p) ? `Nexus Collectible ${p.id.slice(-3)}` : p.name;
+  const productDescription = (p) => isRug(p) ? "Anadolu halı ve kilim dokumasından esinlenen sınırlı seri kart yüzeyi. Halı · kilim · motif · dokuma." : is280(p) ? "FOREVYE NEXUS için hazırlanmış özgün geometrik sanat, katmanlı materyal dokusu ve sınırlı seri kart yüzeyi." : p.desc;
   const RARITY_LABEL = { common: "Standart", rare: "Nadir", epic: "Destansı", legendary: "Efsanevi", mythic: "Mitik" };
   const rarityClass = (p) => RARITY_LABEL[p.rarity] ? p.rarity : "common";
   const rarityLabel = (p) => RARITY_LABEL[p.rarity] || "Özel";
@@ -26,7 +29,8 @@
     ["precision-engineering", "Mechanical Poetry"], ["finance-heritage", "The Ledger Society"],
     ["modern-surface-lab", "Surface Futures"], ["football-supporters-turkiye", "Stadium Nights · TR"],
     ["football-supporters-international", "World Terraces"], ["basketball-supporters-turkiye", "Courtside · TR"],
-    ["basketball-supporters-international", "Global Courts"], ["anatolian-turkish-rug-motifs", "Anatolian Geometries"]
+    ["basketball-supporters-international", "Global Courts"], ["anatolian-turkish-rug-motifs", "Anatolian Geometries"],
+    ["anatolian-turkish-rug-motifs-ii", "Anatolian Geometries II"], ["anatolian-kilim-carpet-mix", "Kilim & Halı Karması"]
   ];
 
   const fmtFN = (minor) => (Number(minor || 0) / 100).toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -89,7 +93,7 @@
     return '';
   }
   function collectionShowcase() {
-    return `<section class="collection-showcase"><div class="catalog-intro"><div><span class="eyebrow">14 ORIGINAL WORLDS</span><h2>Koleksiyon evrenleri.</h2><p class="lead">Her seri kendi renk, geometri ve materyal diline sahip. Tüm görseller özgün tasarım yorumlarıdır.</p></div><a class="text-link" href="#/browse">280 ürünü keşfet ↗</a></div><div class="collection-tiles">${COLLECTION_ART.map(([id, title]) => {
+    return `<section class="collection-showcase"><div class="catalog-intro"><div><span class="eyebrow">${COLLECTION_ART.length} ORIGINAL WORLDS</span><h2>Koleksiyon evrenleri.</h2><p class="lead">Her seri kendi renk, geometri ve materyal diline sahip. Tüm görseller özgün tasarım yorumlarıdır.</p></div><a class="text-link" href="#/browse">${PRODUCTS.filter(is280).length} ürünü keşfet ↗</a></div><div class="collection-tiles"><a class="collection-tile" href="#/browse?cat=rugs"><img src="assets/collections/anatolian-turkish-rug-motifs.svg" alt="Halı ve kilim kartları" loading="lazy"><span><b>Halı &amp; Kilim</b><small>${PRODUCTS.filter(isRug).length} tasarım · Tüm halı ve kilimler ↗</small></span></a>${COLLECTION_ART.map(([id, title]) => {
       const count = PRODUCTS.filter(p => p.cat === id).length;
       return `<a class="collection-tile" href="#/browse?collection=${encodeURIComponent(id)}"><img src="assets/collections/${id}.svg" alt="${esc(title)} koleksiyon görseli" loading="lazy"><span><b>${esc(title)}</b><small>${count} tasarım · Koleksiyonu keşfet ↗</small></span></a>`;
     }).join("")}</div></section>`;
@@ -128,12 +132,12 @@
         <h2>Fonksiyonel kartlar</h2><p class="lead">Sadece görünüş değil: transfer limitleri, borsa avantajları ve ek kart hakları sunan ürünler.</p><div class="grid">${functions.map(card).join("")}</div>`;
     },
     async browse() {
-      let l = PRODUCTS.filter((p) => (state.cat === "all" || p.cat === state.cat) && (!state.collection || p.cat === state.collection) && (productTitle(p) + productDescription(p)).toLowerCase().includes(state.q.toLowerCase()));
+      let l = PRODUCTS.filter((p) => (state.cat === "all" || (state.cat === "rugs" ? isRug(p) : p.cat === state.cat)) && (!state.collection || p.cat === state.collection) && fold(productTitle(p) + " " + productDescription(p)).includes(fold(state.q)));
       const s = { new: (a, b) => (b.isNew || 0) - (a.isNew || 0), asc: (a, b) => a.price - b.price, desc: (a, b) => b.price - a.price, name: (a, b) => a.name.localeCompare(b.name, "tr") }[state.sort]; l = l.slice().sort(s);
       const selectedCollection = COLLECTION_ART.find(([id]) => id === state.collection);
       return `<h1>Keşfet</h1>${selectedCollection ? `<div class="active-collection"><span>${esc(selectedCollection[1])} koleksiyonu</span><button class="btn ghost" data-clear-collection>Filtreyi kaldır</button></div>` : ""}<div class="bar"><input id="q" type="search" placeholder="Ürün ara" value="${esc(state.q)}" aria-label="Ürün ara">
         <select id="sort" aria-label="Sırala"><option value="new">Yeniler önce</option><option value="asc">Fiyat: düşükten yükseğe</option><option value="desc">Fiyat: yüksekten düşüğe</option><option value="name">Ada göre</option></select></div>
-        <div class="chips">${[{ id: "all", name: "Tümü" }, ...CAT].map((c) => `<button class="chip" data-cat="${c.id}" aria-pressed="${state.cat === c.id}">${ORIGINAL_COLLECTION_NAMES[c.id] || c.name}</button>`).join("")}</div>
+        <div class="chips">${[{ id: "all", name: "Tümü" }, { id: "rugs", name: "Halı & Kilim" }, ...CAT].map((c) => `<button class="chip" data-cat="${c.id}" aria-pressed="${state.cat === c.id}">${ORIGINAL_COLLECTION_NAMES[c.id] || c.name}</button>`).join("")}</div>
         ${l.length ? `<div class="grid">${l.map(card).join("")}</div>` : `<div class="empty">Sonuç yok. Aramayı veya filtreyi değiştir.</div>`}`;
     },
     async product(id) {
@@ -256,6 +260,7 @@
     const [r, a] = path.split("/");
     const params = new URLSearchParams(query);
     state.collection = r === "browse" ? (params.get("collection") || "") : "";
+    if (r === "browse" && params.get("cat")) state.cat = params.get("cat");
     document.querySelectorAll("nav a").forEach((n) => n.classList.toggle("on", n.getAttribute("href") === "#/" + (r || "")));
     const key = r === "p" ? "product" : r || "home"; if (!pages[key]) return (app.innerHTML = '<div class="empty">Sayfa bulunamadı.</div>');
     try { app.innerHTML = await pages[key](a); const so = $("#sort"); if (so) so.value = state.sort; } catch (e) { app.innerHTML = `<div class="empty">Yüklenemedi: ${esc(e.message)} <button class="btn ghost" onclick="location.reload()">Yeniden dene</button></div>`; }
