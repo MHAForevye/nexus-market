@@ -169,8 +169,8 @@
     async me() { const r = await req("GET", "/me"); return { balance: Number(r.balance || 0) / 100, entitlements: entitlementMap(r.entitlements), wishlist: r.wishlist || [], user: r.user, perks: r.perks, limits: r.limits, cards: r.cards || [] }; },
     async ledger() { const r = await req("GET", "/purchases?page=0&size=30"); return (r.items || []).map(x => ({ id: x.id, at: x.at, type: "Purchase", product_id: x.product_id, name: x.name, amount: -Number(x.price || 0) / 100, balance_after: null, serial: x.serial, status: x.status })); },
     async wishlistToggle(id) { const r = await req("POST", "/wishlist", { pid: id }); return r.wishlist || []; },
-    async purchase(id, key, cardId = null) {
-      const r = await req("POST", "/purchase", { pid: id, idem: key, ...(cardId ? { card_id: cardId } : {}) });
+    async purchase(id, key, cardId = null, hideCardName = false) {
+      const r = await req("POST", "/purchase", { pid: id, idem: key, ...(cardId ? { card_id: cardId } : {}), ...(hideCardName ? { hide_card_name: true } : {}) });
       if (r.ok === false) {
         const messages = { sold_out: ["SOLD_OUT", "Bu tasarımın sınırlı stoğu tükendi."], insufficient: ["INSUFFICIENT_BALANCE", "Ana cüzdanındaki FN bakiyesi yetersiz."], insufficient_card: ["INSUFFICIENT_CARD_BALANCE", "Seçtiğin kartın bakiyesi yetersiz. Önce karta FN yükle."], card_disabled: ["CARD_DISABLED", "Devre dışı kartla ödeme yapılamaz."], already_owned: ["ALREADY_OWNED", "Bu ürüne zaten sahipsin."], unavailable: ["UNAVAILABLE", "Ürün şu anda satışta değil."] };
         const m = messages[r.code] || [String(r.code || "ERROR").toUpperCase(), "Satın alma tamamlanamadı."];

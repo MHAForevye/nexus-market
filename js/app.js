@@ -5,33 +5,41 @@
   const fmtDate = (t) => new Date(t).toLocaleString("tr-TR", { dateStyle: "medium", timeStyle: "short" });
   let CAT = [], ME = { balance: 0, entitlements: {}, wishlist: [] }, PRODUCTS = [], EVENTS = [], state = { q: "", cat: "all", collection: "", sort: "new" };
   const ORIGINAL_COLLECTION_NAMES = {
-    "cars-piston-cup":"Apex Velocity", "adventure-time":"Mythic Frontier", "the-amazing-world-of-gumball":"Chroma Playground",
-    "gaming-legends":"Pixel Realms", "executive-materials":"Material Atelier", "luxury-craft":"Atelier Noir",
-    "precision-engineering":"Mechanical Poetry", "finance-heritage":"The Ledger Society", "modern-surface-lab":"Surface Futures",
-    "football-supporters-turkiye":"Stadium Nights · TR", "football-supporters-international":"World Terraces",
-    "basketball-supporters-turkiye":"Courtside · TR", "basketball-supporters-international":"Global Courts",
-    "anatolian-turkish-rug-motifs":"Anatolian Geometries", "anatolian-turkish-rug-motifs-ii":"Anatolian Geometries II",
-    "anatolian-kilim-carpet-mix":"Kilim & Halı Karması"
+    "cars-piston-cup":"Zirve Hızı", "adventure-time":"Efsane Sınırı", "the-amazing-world-of-gumball":"Renk Oyun Alanı",
+    "gaming-legends":"Piksel Diyarları", "executive-materials":"Malzeme Atölyesi", "luxury-craft":"Siyah Atölye",
+    "precision-engineering":"Mekanik Şiir", "finance-heritage":"Defter Cemiyeti", "modern-surface-lab":"Yüzey Geleceği",
+    "football-supporters-turkiye":"Stadyum Geceleri · TR", "football-supporters-international":"Dünya Tribünleri",
+    "basketball-supporters-turkiye":"Saha Kenarı · TR", "basketball-supporters-international":"Dünya Sahaları",
+    "anatolian-turkish-rug-motifs":"Anadolu Geometrileri", "anatolian-turkish-rug-motifs-ii":"Anadolu Geometrileri II",
+    "anatolian-kilim-carpet-mix":"Kilim & Halı Karması", "anatolian-weaves":"Anadolu Dokumaları"
   };
   const is280 = (p) => /^nx(?:250|280)_\d{3}$/.test(String(p?.id || ""));
   const isRug = (p) => p?.collection_type === "turkish_rug_motif";
+  // Arama Türkçe karakterden bağımsız: "hali" → "halı", "seccade", "kilim"
   const fold = (s) => String(s || "").toLocaleLowerCase("tr").replace(/ı/g, "i").replace(/ş/g, "s").replace(/ğ/g, "g").replace(/ü/g, "u").replace(/ö/g, "o").replace(/ç/g, "c").replace(/İ/g, "i");
-  const productTitle = (p) => isRug(p) ? p.name : is280(p) ? `Nexus Collectible ${p.id.slice(-3)}` : p.name;
-  const productDescription = (p) => isRug(p) ? "Anadolu halı ve kilim dokumasından esinlenen sınırlı seri kart yüzeyi. Halı · kilim · motif · dokuma." : is280(p) ? "FOREVYE NEXUS için hazırlanmış özgün geometrik sanat, katmanlı materyal dokusu ve sınırlı seri kart yüzeyi." : p.desc;
+  const n280 = () => PRODUCTS.filter(is280).length;
+  // Halı/kilim kartları kendi adıyla görünür; diğer koleksiyonlar genel başlıkla kalır.
+  const productTitle = (p) => isRug(p) && p.name && !/^Nexus Collectible/i.test(p.name) ? p.name : is280(p) ? `Nexus Koleksiyon Kartı ${p.id.slice(-3)}` : p.name;
+  // Ürün metnindeki iç tasarım notları gösterilmez; yalnızca kart tanımı ve palet kalır.
+  const rugDesc = (p) => { let d = String(p.desc || ""); const i = d.indexOf(" Geleneksel dokuma geometrisini"); if (i >= 0) { const m = /renk paleti: ([^.]*)\./.exec(d); d = d.slice(0, i) + (m ? " Palet: " + m[1] + "." : ""); } const j = d.indexOf(" Resmî bir yöre"); if (j >= 0) d = d.slice(0, j); return d; };
+  const productDescription = (p) => isRug(p) && p.desc ? rugDesc(p) : is280(p) ? "FOREVYE NEXUS için hazırlanmış özgün geometrik sanat, katmanlı materyal dokusu ve sınırlı seri kart yüzeyi." : p.desc;
   const RARITY_LABEL = { common: "Standart", rare: "Nadir", epic: "Destansı", legendary: "Efsanevi", mythic: "Mitik" };
   const rarityClass = (p) => RARITY_LABEL[p.rarity] ? p.rarity : "common";
   const rarityLabel = (p) => RARITY_LABEL[p.rarity] || "Özel";
-  const collectionTitle = (p) => ORIGINAL_COLLECTION_NAMES[p.cat] || p.collection || "NEXUS Originals";
+  const collectionTitle = (p) => ORIGINAL_COLLECTION_NAMES[p.cat] || p.collection || "NEXUS Özgün";
   const COLLECTION_ART = [
-    ["cars-piston-cup", "Apex Velocity"], ["adventure-time", "Mythic Frontier"],
-    ["the-amazing-world-of-gumball", "Chroma Playground"], ["gaming-legends", "Pixel Realms"],
-    ["executive-materials", "Material Atelier"], ["luxury-craft", "Atelier Noir"],
-    ["precision-engineering", "Mechanical Poetry"], ["finance-heritage", "The Ledger Society"],
-    ["modern-surface-lab", "Surface Futures"], ["football-supporters-turkiye", "Stadium Nights · TR"],
-    ["football-supporters-international", "World Terraces"], ["basketball-supporters-turkiye", "Courtside · TR"],
-    ["basketball-supporters-international", "Global Courts"], ["anatolian-turkish-rug-motifs", "Anatolian Geometries"],
-    ["anatolian-turkish-rug-motifs-ii", "Anatolian Geometries II"], ["anatolian-kilim-carpet-mix", "Kilim & Halı Karması"]
+    ["cars-piston-cup", "Zirve Hızı"], ["adventure-time", "Efsane Sınırı"],
+    ["the-amazing-world-of-gumball", "Renk Oyun Alanı"], ["gaming-legends", "Piksel Diyarları"],
+    ["executive-materials", "Malzeme Atölyesi"], ["luxury-craft", "Siyah Atölye"],
+    ["precision-engineering", "Mekanik Şiir"], ["finance-heritage", "Defter Cemiyeti"],
+    ["modern-surface-lab", "Yüzey Geleceği"], ["football-supporters-turkiye", "Stadyum Geceleri · TR"],
+    ["football-supporters-international", "Dünya Tribünleri"], ["basketball-supporters-turkiye", "Saha Kenarı · TR"],
+    ["basketball-supporters-international", "Dünya Sahaları"], ["anatolian-turkish-rug-motifs", "Anadolu Geometrileri"],
+    ["anatolian-turkish-rug-motifs-ii", "Anadolu Geometrileri II"], ["anatolian-kilim-carpet-mix", "Kilim & Halı Karması"],
+    ["anatolian-weaves", "Anadolu Dokumaları"]
   ];
+  // Ana sayfa: tüm halı/kilim koleksiyonlarını tek çatı altında toplayan ilk kutu
+  const TILE_ART = [["rugs", "Halı & Kilim"], ...COLLECTION_ART];
 
   const fmtFN = (minor) => (Number(minor || 0) / 100).toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   function communityArt(card, suffix) {
@@ -51,10 +59,10 @@
   function skinArt(p) { const d = { orientation: p.orientation === "portrait" ? "portrait" : "landscape", layers: [{ id: "bg", type: "background", visible: true, locked: true, properties: { mode: "solid", colors: ["#000000"], angle: 0, finish: "matte", texture: "none" } }], userDisplayName: "PLAYER NAME", chipStyle: "gold" };
     return window.FNXRender.cardSvg(d, { last4: "0000", cardToken: "NXC-DEMO-0000", skin: p.skin, skinSerial: "" }, { prefix: "m" + p.skin + Math.random().toString(36).slice(2, 5) }).replace('class="card-svg"', 'class="art skin ' + rarityClass(p) + '-art" data-card-id="' + esc(p.id) + '" data-orientation="' + (p.orientation === "portrait" ? "portrait" : "landscape") + '"'); }
   function cardReverse(p) {
-    const rarity = ({common:"STANDARD",rare:"RARE",epic:"EPIC",legendary:"LEGENDARY",mythic:"MYTHIC"})[p.rarity] || "NEXUS EDITION";
+    const rarity = ({common:"STANDART",rare:"NADİR",epic:"DESTANSI",legendary:"EFSANEVİ",mythic:"MİTİK"})[p.rarity] || "NEXUS SERİSİ";
     let h = 0; for (const c of p.id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
     const emblem = ["✧","◇","✦","⬡","✺"][h % 5];
-    return `<div class="nx-card-reverse" data-orientation="${p.orientation === "portrait" ? "portrait" : "landscape"}" role="img" aria-label="${esc(productTitle(p))} kartının arka yüzü"><div class="nx-reverse-frame"><span>FOREVYE NEXUS</span><i>${emblem}</i><b>${esc(rarity)}</b><strong>${String(h).padStart(8,"0").slice(0,8)}</strong><small>ORIGINAL DIGITAL COLLECTIBLE · ${p.orientation === "portrait" ? "PORTRAIT" : "LANDSCAPE"}</small></div></div>`;
+    return `<div class="nx-card-reverse" data-orientation="${p.orientation === "portrait" ? "portrait" : "landscape"}" role="img" aria-label="${esc(productTitle(p))} kartının arka yüzü"><div class="nx-reverse-frame"><span>FOREVYE NEXUS</span><i>${emblem}</i><b>${esc(rarity)}</b><strong>${String(h).padStart(8,"0").slice(0,8)}</strong><small>ÖZGÜN DİJİTAL KOLEKSİYON · ${p.orientation === "portrait" ? "DİKEY" : "YATAY"}</small></div></div>`;
   }
   function art(p) { if (is280(p) && p.skin) return `<img class="art skin ${rarityClass(p)}-art" data-card-id="${esc(p.id)}" data-orientation="${p.orientation === "portrait" ? "portrait" : "landscape"}" src="assets/cards/${esc(p.id)}.svg" alt="${esc(productTitle(p))} özgün kart sanat eseri" loading="lazy">`; if (p.skin) return skinArt(p); // ürün görseli yoksa kimliğe dayalı geometrik yer tutucu
     let h = 0; for (const c of p.id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
@@ -93,9 +101,9 @@
     return '';
   }
   function collectionShowcase() {
-    return `<section class="collection-showcase"><div class="catalog-intro"><div><span class="eyebrow">${COLLECTION_ART.length} ORIGINAL WORLDS</span><h2>Koleksiyon evrenleri.</h2><p class="lead">Her seri kendi renk, geometri ve materyal diline sahip. Tüm görseller özgün tasarım yorumlarıdır.</p></div><a class="text-link" href="#/browse">${PRODUCTS.filter(is280).length} ürünü keşfet ↗</a></div><div class="collection-tiles"><a class="collection-tile" href="#/browse?cat=rugs"><img src="assets/collections/anatolian-turkish-rug-motifs.svg" alt="Halı ve kilim kartları" loading="lazy"><span><b>Halı &amp; Kilim</b><small>${PRODUCTS.filter(isRug).length} tasarım · Tüm halı ve kilimler ↗</small></span></a>${COLLECTION_ART.map(([id, title]) => {
-      const count = PRODUCTS.filter(p => p.cat === id).length;
-      return `<a class="collection-tile" href="#/browse?collection=${encodeURIComponent(id)}"><img src="assets/collections/${id}.svg" alt="${esc(title)} koleksiyon görseli" loading="lazy"><span><b>${esc(title)}</b><small>${count} tasarım · Koleksiyonu keşfet ↗</small></span></a>`;
+    return `<section class="collection-showcase"><div class="catalog-intro"><div><span class="eyebrow">${COLLECTION_ART.length} ÖZGÜN EVREN</span><h2>Koleksiyon evrenleri.</h2><p class="lead">Her seri kendi renk, geometri ve materyal diline sahip. Tüm görseller özgün tasarım yorumlarıdır.</p></div><a class="text-link" href="#/browse">${n280()} ürünü keşfet ↗</a></div><div class="collection-tiles">${TILE_ART.map(([id, title]) => {
+      const virt = id === "rugs", count = virt ? PRODUCTS.filter(isRug).length : PRODUCTS.filter(p => p.cat === id).length, img = virt ? "anatolian-kilim-carpet-mix" : id;
+      return `<a class="collection-tile" href="#/browse?${virt ? "cat=rugs" : "collection=" + encodeURIComponent(id)}"><img src="assets/collections/${img}.svg" alt="${esc(title)} koleksiyon görseli" loading="lazy"><span><b>${esc(title)}</b><small>${count} tasarım · Koleksiyonu keşfet ↗</small></span></a>`;
     }).join("")}</div></section>`;
   }
   function priceTag(p) { return p.acq.includes("Purchase") ? `<span class="price">${p.price} ${C.CURRENCY}</span>` : `<span class="price free">${p.acq.includes("Event") ? "Etkinlik" : "Ödül"}</span>`; }
@@ -118,16 +126,16 @@
       const act = EVENTS.filter((e) => e.status === "active");
       const featured = designs.filter((p) => p.isNew).slice(0, 4);
       const limited = designs.filter((p) => p.stock_left != null).slice(0, 6);
-      return `<section class="hero"><div class="hero-copy"><span class="eyebrow">FOREVYE NEXUS · DIGITAL ATELIER</span><h1>Kartın, koleksiyonun, imzan.</h1>
+      return `<section class="hero"><div class="hero-copy"><span class="eyebrow">FOREVYE NEXUS · DİJİTAL ATÖLYE</span><h1>Kartın, koleksiyonun, imzan.</h1>
         <p class="lead">Sıradan kart yüzeylerinden fazlası. Mücevher işçiliğinde SVG tasarımlar, numaralı özel edisyonlar ve gerçek hesap avantajları tek vitrinde.</p>
         <div class="hero-stats"><span><b>${designs.length}</b><small>özel tasarım</small></span><span><b>${designs.filter(p => p.stock_left != null).length}</b><small>sınırlı seri</small></span><span><b>01</b><small>ortak koleksiyon</small></span></div>
         <div class="hero-actions"><a class="btn" href="#/browse">Koleksiyonu keşfet</a><a class="btn ghost" href="#/collection">Koleksiyonum</a></div></div>
         ${feat ? `<a class="hero-art" href="#/p/${feat.id}" aria-label="${esc(productTitle(feat))} koleksiyonunu keşfet"><span class="hero-art-label">ÖNE ÇIKAN TASARIM</span>${art(feat)}<strong>${esc(productTitle(feat))}</strong><small>${esc(productDescription(feat))}</small></a>` : ""}</section>
-        <section class="catalog-intro"><div><span class="eyebrow">THE COLLECTION</span><h2>Bir tasarımdan fazlası.</h2><p class="lead">Her yüzeyin kendi karakteri, üretim adedi ve koleksiyon değeri var. Fonksiyonel kart satın alımları doğrudan banka kartlarına eklenir; kart tasarlama ekranına girip çıkman gerekmez.</p></div><a class="text-link" href="#/browse">Tüm tasarımları gör ↗</a></section>
+        <section class="catalog-intro"><div><span class="eyebrow">KOLEKSİYON</span><h2>Bir tasarımdan fazlası.</h2><p class="lead">Her yüzeyin kendi karakteri, üretim adedi ve koleksiyon değeri var. Fonksiyonel kart satın alımları doğrudan banka kartlarına eklenir; kart tasarlama ekranına girip çıkman gerekmez.</p></div><a class="text-link" href="#/browse">Tüm tasarımları gör ↗</a></section>
         <div class="grid featured-grid">${(featured.length ? featured : designs.slice(0,4)).map(card).join("")}</div>
         ${collectionShowcase()}
         ${act.length ? `<h2>Etkinlik vitrini</h2><div class="list">${act.map(evItem).join("")}</div>` : ""}
-        <section class="collection-banner"><div><span class="eyebrow">LIMITED OBJECTS</span><h2>Az üretildi. Sana özel.</h2><p>Numaralı seriler stok bitince yeniden üretilmez. Kalan adetleri ürün kartlarından takip et.</p></div><a class="btn" href="#/browse">Sınırlı serileri incele</a></section>
+        <section class="collection-banner"><div><span class="eyebrow">SINIRLI SERİLER</span><h2>Az üretildi. Sana özel.</h2><p>Numaralı seriler stok bitince yeniden üretilmez. Kalan adetleri ürün kartlarından takip et.</p></div><a class="btn" href="#/browse">Sınırlı serileri incele</a></section>
         <h2>Son koleksiyonlar</h2><div class="grid">${limited.map(card).join("")}</div>
         <h2>Fonksiyonel kartlar</h2><p class="lead">Sadece görünüş değil: transfer limitleri, borsa avantajları ve ek kart hakları sunan ürünler.</p><div class="grid">${functions.map(card).join("")}</div>`;
     },
@@ -173,19 +181,19 @@
         const have = !!ME.entitlements[p.id];
         return `<article class="nx-gallery-card ${have ? 'is-owned' : 'is-locked'} rarity-${rarityClass(p)}"><a href="#/p/${p.id}" aria-label="${esc(productTitle(p))} kart detayları">${art(p)}<span class="nx-gallery-state">${have ? '✓ Koleksiyonunda' : 'Kilitli'}</span></a><div><b>${esc(productTitle(p))}</b><small>${esc(collectionTitle(p))} · ${rarityLabel(p)}</small></div></article>`;
       }).join("");
-      return `<section class="nx-collection-head"><span class="eyebrow">THE 280 MASTER GALLERY</span><h1>Koleksiyon arşivin.</h1><p class="lead">280 özgün kartı keşfet, sahip olduklarını sergile ve her serideki ilerlemeni takip et.</p><div class="nx-completion"><div class="nx-completion-number"><strong>${owned280.length}</strong><span>/ ${all.length} kart</span></div><div class="nx-completion-copy"><b>%${pct} tamamlandı</b><small>${all.length - owned280.length} kart keşfedilmeyi bekliyor</small><div class="nx-progress-track"><i style="width:${pct}%"></i></div></div></div></section><section class="nx-collection-progress"><h2>Seri ilerlemesi</h2><div class="nx-progress-list">${groups}</div></section><section class="nx-gallery"><div class="catalog-intro"><div><span class="eyebrow">CURATED ARCHIVE</span><h2>280 kartlık galeri</h2><p class="lead">Kilitli kartlar önizlenebilir; sahip olduğun kartlar galeri üzerinde işaretlenir.</p></div><a class="text-link" href="#/browse">Market'e dön ↗</a></div><div class="nx-gallery-grid">${gallery}</div></section><section class="nx-owned-extra"><h2>Diğer sahip oldukların</h2>${PRODUCTS.filter((p) => ME.entitlements[p.id] && !is280(p)).length ? `<div class="grid">${PRODUCTS.filter((p) => ME.entitlements[p.id] && !is280(p)).map(colCard).join("")}</div>` : '<p class="empty">280 kart dışındaki ürünlerin burada görünecek.</p>'}</section>`;
+      return `<section class="nx-collection-head"><span class="eyebrow">ANA GALERİ</span><h1>Koleksiyon arşivin.</h1><p class="lead">${all.length} özgün kartı keşfet, sahip olduklarını sergile ve her serideki ilerlemeni takip et.</p><div class="nx-completion"><div class="nx-completion-number"><strong>${owned280.length}</strong><span>/ ${all.length} kart</span></div><div class="nx-completion-copy"><b>%${pct} tamamlandı</b><small>${all.length - owned280.length} kart keşfedilmeyi bekliyor</small><div class="nx-progress-track"><i style="width:${pct}%"></i></div></div></div></section><section class="nx-collection-progress"><h2>Seri ilerlemesi</h2><div class="nx-progress-list">${groups}</div></section><section class="nx-gallery"><div class="catalog-intro"><div><span class="eyebrow">CURATED ARCHIVE</span><h2>${all.length} kartlık galeri</h2><p class="lead">Kilitli kartlar önizlenebilir; sahip olduğun kartlar galeri üzerinde işaretlenir.</p></div><a class="text-link" href="#/browse">Market'e dön ↗</a></div><div class="nx-gallery-grid">${gallery}</div></section><section class="nx-owned-extra"><h2>Diğer sahip oldukların</h2>${PRODUCTS.filter((p) => ME.entitlements[p.id] && !is280(p)).length ? `<div class="grid">${PRODUCTS.filter((p) => ME.entitlements[p.id] && !is280(p)).map(colCard).join("")}</div>` : '<p class="empty">Satın aldığın koleksiyon kartları burada görünecek.</p>'}</section>`;
     },
     async community() {
       const r = await A.communityListings();
       const listings = r.items || [];
-      return `<section class="community-head"><span class="eyebrow">NEXUS COMMUNITY EXCHANGE</span><h1>Topluluk pazarı.</h1><p class="lead">Kullanıcıların kendi kart editörlerinde ücretsiz araçlarla oluşturduğu özgün tasarımları keşfet ve satın al. Kart, satın alımda doğrudan senin hesabına aktarılır.</p><div class="community-fee"><b>%30 platform komisyonu</b><span>Satışta fiyatın %30’u platform payı, %70’i satıcının FN bakiyesine aktarılır. Alıcı ilan fiyatını öder.</span></div></section>
+      return `<section class="community-head"><span class="eyebrow">NEXUS TOPLULUK PAZARI</span><h1>Topluluk pazarı.</h1><p class="lead">Kullanıcıların kendi kart editörlerinde ücretsiz araçlarla oluşturduğu özgün tasarımları keşfet ve satın al. Kart, satın alımda doğrudan senin hesabına aktarılır.</p><div class="community-fee"><b>%30 platform komisyonu</b><span>Satışta fiyatın %30’u platform payı, %70’i satıcının FN bakiyesine aktarılır. Alıcı ilan fiyatını öder.</span></div></section>
       ${listings.length ? `<div class="community-grid">${listings.map((x) => `<article class="community-card"><div class="community-card-art">${communityArt(x.card, x.id)}</div><div class="community-card-body"><span class="tag">Kullanıcı tasarımı</span><h3>${esc(x.title)}</h3><p>${esc(x.description || 'Özgün topluluk kart tasarımı.')}</p><div class="community-seller">@${esc(x.seller.username)} · ${fmtDate(x.created_at)}</div><div class="community-buy-row"><b>${fmtFN(x.price_minor)} FN</b><button class="btn" data-community-buy="${esc(x.id)}">Satın al</button></div></div></article>`).join('')}</div>` : '<div class="empty">Henüz topluluk ilanı yok. Kendi kartını satışa çıkararak ilk ilanı sen oluşturabilirsin.</div>'}
       <p class="note">Topluluk satışları oyun içi FN ile gerçekleşir; gerçek para ödemesi veya banka işlemi değildir.</p>`;
     },
     async sell() {
       const r = await A.communityMine(), cards = r.cards || [], listings = r.listings || [];
       const eligible = cards.filter((c) => c.can_sell);
-      return `<section class="community-head"><span class="eyebrow">YOUR CREATOR DESK</span><h1>Kartını satışa çıkar.</h1><p class="lead">Kendi oluşturduğun ve ücretli Market yüzeyi takılı olmayan kartları listeleyebilirsin. Satışta %30 komisyon kesilir; kalan %70 FN anında hesabına geçer.</p></section>
+      return `<section class="community-head"><span class="eyebrow">TASARIMCI MASAN</span><h1>Kartını satışa çıkar.</h1><p class="lead">Kendi oluşturduğun ve ücretli Market yüzeyi takılı olmayan kartları listeleyebilirsin. Satışta %30 komisyon kesilir; kalan %70 FN anında hesabına geçer.</p></section>
       ${listings.length ? `<section class="community-owned-listings"><h2>İlanların</h2>${listings.map((x) => `<div class="item"><div><b>${esc(x.title)}</b><small>${fmtFN(x.price_minor)} FN · Tahmini net: ${fmtFN(x.seller_proceeds_minor)} FN · ${x.status === 'active' ? 'Satışta' : x.status}</small></div>${x.status === 'active' ? `<button class="btn ghost" data-community-cancel="${esc(x.id)}">İlanı geri çek</button>` : ''}</div>`).join('')}</section>` : ''}
       <h2>Satışa uygun kartların</h2><p class="note">Kartın varsayılan olmamalı ve bakiyesi 0 FN olmalı. Satışa çıkarmadan önce başka kartı varsayılan seç.</p>
       ${eligible.length ? `<div class="community-sell-grid">${eligible.map((c) => `<article class="community-sell-card" data-market-sell-card="${esc(c.id)}"><div class="community-card-art">${communityArt(c, c.id)}</div><div class="community-card-body"><h3>${esc(c.display_name || c.label || 'Adsız kart')}</h3><small>Özgün kart · ${c.status === 'active' ? 'Aktif' : 'Devre dışı'}</small><label class="field"><span>İlan başlığı</span><input data-title maxlength="60" value="${esc(c.display_name || c.label || 'Özgün kart')}"></label><label class="field"><span>Kısa açıklama</span><textarea data-description maxlength="260" rows="2" placeholder="Tasarımın hakkında kısa bilgi"></textarea></label><label class="field"><span>Satış fiyatı (FN)</span><input data-price type="number" min="0.01" step="0.01" placeholder="Örn. 250"></label><p class="community-net" data-net-preview>Komisyon ve net tutar fiyat girince hesaplanır.</p><button class="btn" data-community-list="${esc(c.id)}">Topluluk pazarında yayınla</button></div></article>`).join('')}</div>` : '<div class="empty">Şu anda satışa uygun kartın yok. Kart oluştur, ücretli yüzey takma, bakiyesini sıfırla ve varsayılan kart olmaktan çıkar.</div>'}
@@ -214,6 +222,7 @@
       m.innerHTML = `<div class="dlg" role="dialog" aria-modal="true"><h3>Satın alma onayı</h3>
         <div class="row"><span>${esc(productTitle(p))}</span><b>${fmt(p.price)} ${C.CURRENCY}</b></div>
         <label class="field"><span>Ödeme kaynağı</span><select id="purchase-source">${opts}</select></label>
+        ${p.skin ? `<label class="field" style="display:flex;align-items:center;gap:10px"><input id="hide-card-name" type="checkbox" ${String(p.name || '').length > 30 ? 'checked disabled' : ''}><span>Kartımda ürün adı yazmasın</span></label><p class="note">${String(p.name || '').length > 30 ? 'Bu ürünün adı kart etiketi sınırını aşıyor; kart etiketi otomatik boş bırakılacak.' : 'Seçersen yalnızca kartın özel etiketi boş kalır. Market ürün adı ve satın alma kaydı değişmez.'}</p>` : ''}
         <p id="purchase-source-info" class="note"></p>
         <div class="acts"><button class="btn ghost" data-x="0">Vazgeç</button><button class="btn" data-x="1">Satın al</button></div></div>`;
       const select = m.querySelector("#purchase-source"), info = m.querySelector("#purchase-source-info"), submit = m.querySelector("[data-x='1']");
@@ -229,7 +238,7 @@
       m.onclick = (e) => {
         const x = e.target.dataset.x;
         if (x === "0") done(false);
-        else if (x === "1" && !submit.disabled) done({ cardId: select.value || null });
+        else if (x === "1" && !submit.disabled) done({ cardId: select.value || null, hideCardName: !!m.querySelector('#hide-card-name')?.checked || String(p.name || '').length > 30 });
         else if (e.target === m) done(false);
       };
       update(); submit.focus();
@@ -241,7 +250,7 @@
     const choice = await purchaseDialog(p);
     if (!choice) return;
     try {
-      const result = await A.purchase(id, A.uid("idem"), choice.cardId);
+      const result = await A.purchase(id, A.uid("idem"), choice.cardId, choice.hideCardName);
       if (p.skin) {
         const deliveredId = result.delivery?.card?.id || deliveredCardFor(p)?.id || "";
         toast("Kartın bankaya eklendi. Banka kartın açılıyor…");
@@ -275,7 +284,7 @@
         const p = PRODUCTS.find((x) => x.id === location.hash.split("/").pop());
         if (p && p.rarity === "legendary") {
           const m = $("#modal"); m.hidden = false;
-          m.innerHTML = `<div class="nx-reveal-scene" role="dialog" aria-modal="true" aria-label="Efsanevi kart açılışı"><div class="nx-reveal-orbit"></div><span class="eyebrow">FOREVYE NEXUS · LEGENDARY</span><div class="nx-reveal-card">${art(p)}</div><h2>${esc(productTitle(p))}</h2><p>Efsanevi koleksiyonun bir parçası.</p><button class="btn" data-close-reveal>Galeriye dön</button></div>`;
+          m.innerHTML = `<div class="nx-reveal-scene" role="dialog" aria-modal="true" aria-label="Efsanevi kart açılışı"><div class="nx-reveal-orbit"></div><span class="eyebrow">FOREVYE NEXUS · EFSANEVİ</span><div class="nx-reveal-card">${art(p)}</div><h2>${esc(productTitle(p))}</h2><p>Efsanevi koleksiyonun bir parçası.</p><button class="btn" data-close-reveal>Galeriye dön</button></div>`;
         }
       }
       else if (t.hasAttribute("data-close-reveal")) { const m = $("#modal"); m.hidden = true; m.innerHTML = ""; }
@@ -352,7 +361,8 @@
       const session = await A.boot();
       if (!session.authenticated) { showLoginGate(); return; }
       authenticated = true; $("#nav").hidden = false; $("#bal").hidden = false;
-      const c = await A.catalog(); CAT = c.categories; EVENTS = c.events; PRODUCTS = await A.products(); await refreshMe();
+      const c = await A.catalog(); CAT = c.categories; EVENTS = c.events; PRODUCTS = await A.products();
+      COLLECTION_ART.forEach(([id, name]) => { if (PRODUCTS.some((p) => p.cat === id) && !CAT.some((x) => x.id === id)) CAT = CAT.concat([{ id, name }]); }); await refreshMe();
       if (session.productId) location.hash = "#/p/" + encodeURIComponent(session.productId);
       await render();
     } catch (e) { showLoadError(e); }
